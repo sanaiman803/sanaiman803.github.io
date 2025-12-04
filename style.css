@@ -1,0 +1,256 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Georgia, serif;
+    background: linear-gradient(to bottom right, #e7f5ff, #ffffff);
+    color: #3b5762;
+}
+
+body.dark-mode {
+    background: rgb(33, 47, 54);
+    color: white;
+}
+
+
+nav {
+    background: #5a98a6;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(to bottom right, #80c5d1, #5aaab8);
+    color: white;
+    border-radius: 0 0 20px 20px;
+}
+
+
+header h1, header h2 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+
+section {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+.city-card {
+    display: flex;
+    background: #ffffff;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.city-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 22px rgba(0,0,0,0.18);
+}
+
+.city-img img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.city-info {
+    padding: 20px;
+}
+
+.city-info h2 {
+    margin-top: 0;
+    font-size: 26px;
+    color: #446b75;
+}
+
+
+.btn {
+    display: inline-block;
+    background: #7ebbc8;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.btn2 {
+    background: #5a98a6;
+}
+
+.center-btns {
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    .city-card {
+        flex-direction: column;
+    }
+
+    .city-img img {
+        width: 100%;
+    }
+}
+
+
+.page3-gallery img {
+    width: 260px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.page3-gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+.faq-button {
+    width: 100%;
+    background: #5a98a6;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: left;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.faq-button:hover {
+    background: #4d8895;
+    transform: scale(1.01);
+}
+
+.faq-button::after {
+    content: "▼";
+    position: absolute;
+    right: 20px;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.faq-button.open::after {
+    transform: rotate(-180deg);
+}
+
+/* FAQ Answer Box */
+.faq-answer {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-left: 5px solid #5a98a6;
+    border-radius: 0 0 10px 10px;
+    margin-top: -8px;
+    margin-bottom: 12px;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    animation: fadeIn 0.35s ease;
+}
+
+/* FAQ Fade Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-5px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+
+.dark-mode .faq-button {
+    background: #2e3a3d;
+    color: white;
+}
+
+.dark-mode .faq-button:hover {
+    background: #46575b;
+}
+
+.dark-mode .faq-answer {
+    background: #1f2729;
+    color: #e0e0e0;
+    border-left-color: #6ac1d4;
+}
+
+.faq-button::after {
+    content: "\25BC";
+    position: absolute;
+    right: 20px;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+/* Dark mode navbar */
+.dark-mode nav {
+    background: #2b3a40;
+}
+
+/* Dark mode header */
+.dark-mode header {
+    background: linear-gradient(to bottom right, #253237, #1c2b30);
+    color: white;
+}
+
+/* Dark mode main cards */
+.dark-mode .city-card {
+    background: #27343a;
+    color: white;
+    box-shadow: 0 0 12px rgba(255,255,255,0.1);
+}
+
+
+.dark-mode .city-info h2 {
+    color: #a8e1ef;
+}
+
+
+.dark-mode .btn {
+    background: #88d2e2;
+    color: black;
+}
+
+.dark-mode .btn2 {
+    background: #5a98a6;
+    color: white;
+}
+
+
+.dark-mode .page3-gallery img {
+    box-shadow: 0 4px 10px rgba(255,255,255,0.1);
+}
+* {
+    transition: background 0.4s, color 0.4s, box-shadow 0.4s;
+}
+
+

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQs & Contact</title>
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="travel_webpage2.html">About</a>
+    <a href="travel_webpage3.html" class="active">FAQs</a>
+</nav>
+
+<header>
+    <h2>For You</h2>
+</header>
+
+<section>
+
+    <h1>Lets interact</h1>
+    <p>
+        This page helps visitors learn more about Pakistan, ask questions, and share their thoughts.
+        Explore the FAQs below, switch to dark mode, or fill out the form to give your feedback.
+    </p>
+
+    <button onclick="toggleTheme()" class="btn">Dark Mode</button>
+
+    <h1>Frequently Asked Questions</h1>
+
+    <button class="faq-button" onclick="toggleFaq(this, 1)">
+        Best time to visit northern Pakistan?
+    </button>
+    <div id="faq1" class="faq-answer">April to October.</div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 2)">
+        Is Pakistan safe?
+    </button>
+    <div id="faq2" class="faq-answer">Yes, tourist areas are peaceful.</div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 3)">
+        What food should I try?
+    </button>
+    <div id="faq3" class="faq-answer">Biryani, Karahi, Kababs.</div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 4)">
+        Do I need a guide for travelling?
+    </button>
+    <div id="faq4" class="faq-answer">
+        Not always. Many places are easy to explore, but a guide helps in mountains.
+    </div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 5)">
+        Which city is best for food?
+    </button>
+    <div id="faq5" class="faq-answer">Lahore and Karachi are famous for delicious food.</div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 6)">
+        How is the weather in Pakistan?
+    </button>
+    <div id="faq6" class="faq-answer">
+        It depends! North is cold, while south is warmer.
+    </div>
+
+    <button class="faq-button" onclick="toggleFaq(this, 7)">
+        What language is spoken?
+    </button>
+    <div id="faq7" class="faq-answer">Urdu is the national language. English is also widely understood.</div>
+
+    <h2>Visitors Love These!</h2>
+    <p>Some places that tourists often talk about:</p>
+
+    <div class="page3-gallery">
+        <img src="images/hunza.webp" alt="Hunza Valley">
+        <img src="images/isb.jpg" alt="Islamabad">
+        <img src="images/kar.webp" alt="Karachi">
+    </div>
+
+    <h2>Share Your Thoughts</h2>
+
+    <form>
+        Name:<br>
+        <input type="text"><br><br>
+
+        Favourite Place Visited:<br>
+        <input type="text"><br><br>
+
+        What did you enjoy most about Pakistan?<br>
+        <input type="text" placeholder="culture, food, people, scenery etc"><br><br>
+
+        <input type="submit" class="btn" value="Submit">
+    </form>
+
+    <p>
+        Thank you for visiting! Your opinion helps us improve and inspires new travelers.
+    </p>
+
+    <br>
+
+    <a href="travel_webpage2.html" class="btn">Back</a>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
